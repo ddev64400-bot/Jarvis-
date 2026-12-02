@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "An AI voice assistant for Android named JARVIS. Speaks in Hindi by default, executes device actions (flashlight, calls, SMS, camera, apps, battery), powered by Gemini AI with complete exportable Android Studio project.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
